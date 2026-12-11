@@ -1,0 +1,14 @@
+# Secrets and local config
+.env
+*.key
+license*.txt
+local.properties
+
+# Build output
+build/
+bin/
+obj/
+dist/
+node_modules/
+__pycache__/
+*.log

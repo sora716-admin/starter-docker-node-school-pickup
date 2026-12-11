@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>School Pickup Authorization - FaceOnLive SDK</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <section class="intro">
+      <h1>School Pickup Authorization</h1>
+      <p>Check that an adult collecting a child is on the authorized list.</p>
+    </section>
+    <section class="capture">
+      <video id="camera" autoplay playsinline muted></video>
+      <canvas id="snapshot" hidden></canvas>
+      <div class="actions">
+        <button id="capture" type="button">Check now</button>
+      </div>
+      <p id="status" role="status"></p>
+      <pre id="result" hidden></pre>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
